@@ -1,0 +1,12 @@
+topic_a,topic_b,relation_type,note
+T_DERIV_EXTREME,T_INEQ_BASIC,combined,导数证明不等式
+T_DERIV_MONO,T_TRIG_CONCEPT,combined,三角函数为载体的导数题
+T_DERIV_EXTREME,T_SEQ_GEOM,combined,放缩法求和用导数构造
+T_TRIG_IDENTITY,T_VEC2D_DOT,tool_for,向量数量积推导三角恒等式
+T_TRIG_SOLVE,T_VEC2D_APP,combined,解三角形中的向量方法
+T_SOLID_POSITION,T_VEC3D_APPLY,tool_for,向量法与综合法解立几
+T_ELLIPSE,T_LINE_EQ,combined,直线与椭圆联立
+T_PROB_DIST,T_STAT_ESTIMATE,combined,概率分布+数字特征
+T_FUNC_MODEL,T_STAT_REGRESS,analogous,函数建模与回归模型
+T_FUNC_CONCEPT,T_SEQ_ARITH,analogous,等差数列=一次函数离散化
+T_EXP_FUNC,T_SEQ_GEOM,analogous,等比数列=指数函数离散化
