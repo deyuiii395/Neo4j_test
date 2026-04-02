@@ -58,3 +58,11 @@ T_EXP_FUNC,T_SEQ_GEOM,recommended,等比数列与指数函数的关系
 T_FUNC_PROP,T_SEQ_ARITH,recommended,等差数列单调性本质是一次函数性质
 T_PERM_COMB,T_PROB_DIST,required,排列组合是分布列计算的工具
 T_BINOMIAL,T_PROB_BINOM,required,二项式定理 → 二项分布
+T_SET_CONCEPT,T_SET_RELATION,required,集合概念是理解子集、包含关系的基础
+T_SET_RELATION,T_SET_OPERATION,required,集合关系（子集、相等）→ 集合运算（交并补）
+T_SET_OPERATION,T_LOGIC_QUANT,required,集合语言是全称/存在量词的基础
+T_LOGIC_QUANT,T_LOGIC_COND,recommended,命题否定与量词 → 充要条件判定
+T_INEQ_PROP,T_QUAD_INEQ,required,不等式性质 → 解一元二次不等式
+T_QUAD_EQ,T_QUAD_INEQ,required,方程根的判别 → 不等式解集结构
+T_QUAD_EQ,T_COMPLEX_CONCEPT,required,一元二次方程判别式Δ<0 → 引入虚数单位i
+T_COMPLEX_CONCEPT,T_COMPLEX_OPER,required,复数概念 → 复数四则运算
